@@ -9,10 +9,11 @@ Desenvolvedor de Brasília focado em **lojas virtuais sob medida**, sistemas web
 
 ### 📂 Projetos em destaque
 - **[loja-perfumes](https://github.com/lucas9999999990/loja-perfumes)**: e-commerce de perfumes importados feito do zero
+- **[lucas-sistema](https://github.com/lucas9999999990/lucas-sistema)**: sistema de gestão da Minas Autopeças, com estoque, vendas, orçamentos em PDF, notas XML e assistente com IA
 - **[ASTER](https://github.com/lucas9999999990/ASTER)**: jogo de nave com 9 naves, chefes, conquistas e progressão
 
 ### 💻 Tecnologias
-Python · HTML · CSS · JavaScript · Mercado Pago API
+Python · HTML · CSS · JavaScript · PostgreSQL · Mercado Pago API
 
 ### 📫 Contato
 Aberto a projetos freelance!
