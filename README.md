@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou o Lucas 👋
 
-<!--
-**lucas9999999990/lucas9999999990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de Brasília focado em **lojas virtuais sob medida**, sistemas web e jogos em Python.
 
-Here are some ideas to get you started:
+### 🛠️ O que eu faço
+- Lojas virtuais completas, sem plataforma pronta: catálogo, carrinho, Mercado Pago, frete e painel administrativo
+- Sistemas de gestão (ex.: controle de estoque e vendas para autopeças)
+- Jogos em Python/pygame e no navegador
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 Projetos em destaque
+- **[loja-perfumes](https://github.com/lucas9999999990/loja-perfumes)**: e-commerce de perfumes importados feito do zero
+- **[ASTER](https://github.com/lucas9999999990/ASTER)**: jogo de nave com 9 naves, chefes, conquistas e progressão
+
+### 💻 Tecnologias
+Python · HTML · CSS · JavaScript · Mercado Pago API
+
+### 📫 Contato
+Aberto a projetos freelance!
+
+- 📧 ferreiralucas11479@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/lucas-ferreira-a85b86328/)
+- 🧑‍💻 [99Freelas](https://www.99freelas.com.br/user/lucas-lf)
